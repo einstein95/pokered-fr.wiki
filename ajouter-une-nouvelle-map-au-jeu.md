@@ -19,14 +19,14 @@ Remplacez cette ligne par une ligne comme ceci:
 +	mapconst TEST_MAP_1,                     6,  5 ; $F4
 ```
 
-- The first part 'mapconst' is required and can't be changed
-- The second part 'TEST_MAP_1' is where you put the name of your map
-	- NOTE: You should follow the same naming format the other maps use to avoid issues down the road
-- The two numbers after the name are the height and width of the map
-	- This needs to match the height and width you used when creating the .blk map file
-- Anything after a semi-colon at the end of a line is a comment, it's not actual code and just used for reference
+- La première partie 'mapconst' est constante et ne peut être changée
+- La seconde partie 'TEST_MAP_1' est l'endroit où vous mettez le nom de la map
+	- NOTE: Vous devriez suivre les mêmes règles de naming que les autres maps pour éviter tout problème pendant le processus
+- Les deux autres nombres après le nom sont la hauteur et la largeur de la map
+	- Bien évidemment, ces valeurs doivent être les mêmes que celles que vous avez utilisées pour créer votre map
+- Tout ce qu'il y a après le point virgule est un commentaire décrivant le code, mais n'est pas compris par le compileur comme un code, ça permet de rendre le code plus compréhensif.
 
-### 3. Create the following file: /data/maps/headers/TestMap1.asm
+### 3. Créez le fichier suivant: /data/maps/headers/TestMap1.asm
 
 ```
 
@@ -35,11 +35,11 @@ Remplacez cette ligne par une ligne comme ceci:
 
 ```
 
-Change 'CEMETERY' to whatever tileset your map uses.
+Changez 'CEMETERY' avec le nom du tileset que vous souhaitez/avez utilisé pour votre map.
 
-Keep the rest the same (use your map's name in place of TestMap1 of course).
+Gardez le reste (ou changez TestMap1 avec le nom de votre map si vous avez décidé de mettre un autre nom).
 
-***Remember to follow the naming scheme--if they use all caps and underscores, do the same thing.***
+***Rappelez vous de suivre le schéma de naming--si ils ont tous des lettres capitales et des underscores, faites la même chose.***
 
 ### 4. Create the following file: /data/maps/objects/TestMap1.asm
 
@@ -57,12 +57,12 @@ TestMap1_Object:
 	def_warps_to TEST_MAP_1
 ```
 
-- The first line, '*db $0*' sets the block used for the outside border of the map
-- The next section, 'def_warps' is for setting up warps
-    - The word 'warp' is required at the beginning of each warp
-	- The first and second numbers are coordinates of where the warp is on the map
-		- Use a map editor like Polished Map to find map coordinates
-    - The third number is a 'warp ID' that indicates which warp to go to on the following map
+- La première ligne, '*db $0*' définit les blocs utilisés à l'extérieur des limites de la map
+- La prochaine section, 'def_warps' est là pour créer des warps(liens entre maps)
+    - Le mot 'warp' est requis au début de chaque warp
+	- Les deux nombres ensuite sont des coordonnées indiquant où se situe le warp sur la map
+		- Utilisez un éditeur de map comme Polished Map pour trouver les coordonnées de la map.
+    - Le troisième nombre est l'identifiant de 'warp' qui indique dans quelle map tu vas attérir après avoir pris le warp
 		- Warps are counted in the order they are listed in the file, starting from 0
         - So the first warp in a file has an ID of 0, the second has an ID of 1, etc.
         - In my example, I'm warping from my TestMap1 to REDS_HOUSE_2F. If you open data/maps/objects/RedsHouse2F.asm and look at the list of warps, you'll only see one warp (the stairway going downstairs). This is the first (and only) warp on that map, so it's ID is 0
