@@ -1,9 +1,12 @@
-Welcome to the pokered wiki!
+Bienvenue dans la traduction du Wiki de Pokered!
+
+Les tutoriels de base en anglais sont disponibles sur cette page : 
+[Wiki pokered](https://github.com/pret/pokered/wiki)
 
 
 ## Pages
 
-- **[Tutorials](Tutorials):** Lots of how-to guides for making custom games.
-- **[Trivia](Trivia):** Interesting facts about Pokémon, Game Freak, and Nintendo in general.
-- **[Bugs and Glitches](Bugs-and-Glitches):** A wiki page documenting fixes for various bugs. TODO: Make this into it's own document.
-- **[Design Flaws](Design-Flaws):** A wiki page documenting workarounds for various design flaws. TODO: Make this into it's own document.
+- **[Tutoriels](Tutoriels):** Des guide pour créer/modifier vos propres versions du jeu.
+- **[Futilités](Futilités):** Faits intéressants sur Pokémon, Game Freak, et Nintendo en général.
+- **[Bugs et Glitches](Bugs-et-Glitches):** Une page documentant les correctifs pour certains bugs. TODO: Make this into it's own document.
+- **[Design Flaws](Design-Flaws):** Une page documentant des solutions de contournement pour les problèmes de conception constatés. TODO: Make this into it's own document.
