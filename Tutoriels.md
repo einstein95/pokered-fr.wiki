@@ -39,7 +39,7 @@ Voici ce que nous avons pour l'instant
 - [Move (Heart Stamp)](Add-a-new-move) -A TRADUIRE
 - [(Advanced) Move](https://github.com/pret/pokered/wiki/(Advanced)-Move) -A TRADUIRE
 - [Wild encounter slots](Wild-encounter-slots) -A TRADUIRE
-- [Add a New Map to the Game](Add-a-New-Map-to-the-Game) -A TRADUIRE
+- [Ajouter une nouvelle map au jeu](ajouter-une-nouvelle-map-au-jeu) -A TRADUIRE
 - [Attack animation tiles](Attack-animation-tiles) -A TRADUIRE
 - [Map Sprite](Add-a-new-map-sprite) -A TRADUIRE
 
