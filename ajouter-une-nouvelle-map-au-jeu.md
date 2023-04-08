@@ -2,9 +2,9 @@
 
 Ce tutoriel est pour ajouter une nouvelle carte au jeu. Ceci n'est PAS un didacticiel de création de carte - ce didacticiel montre les fichiers exacts qui doivent être modifiés pour ajouter une carte au jeu. Par conséquent, il est supposé que vous avez déjà créé votre propre carte personnalisée. J'utiliserai le nom "TestMap1" pour le didacticiel, mais vous devez échanger votre propre nom de carte.
 
-### 1. Met ton fichier carte .blk (TestMap1.blk) dans le dossier [/maps/](../blob/master/maps/) folder
+### 1. Met ton fichier carte .blk (TestMap1.blk) dans le dossier [/maps/](../blob/master/maps/)
 
-### 2. Edite [/constants/map_constants.asm](../blob/master/constants/map_constants.asm)
+### 2. Édite [/constants/map_constants.asm](../blob/master/constants/map_constants.asm)
 
 Cherchez une ligne où il y a écrit 'UNUSED'.
 
