@@ -1,0 +1,99 @@
+This is how tutorials show changes made to files:
+
+```diff
+ this is some code
+-delete red - lines
++add green + lines
+```
+
+There's not too much stuff here right now, but more may be added soon.
+
+Here's all we have so far:
+## Contents
+- [Assembly programming](#assembly-programming)
+- [How to add a new…](#how-to-add-a-new)
+- [How to edit the…](#how-to-edit-the)
+- [Battle engine changes](#battle-engine-changes)
+- [Upgrades to existing features](#upgrades-to-existing-features)
+- [Features from different generations](#features-from-different-generations)
+- [Removing features](#removing-features)
+- [Restoring features](#restoring-features)
+- [Miscellaneous](#miscellaneous)
+- [To do](#to-do)
+
+## Assembly programming
+- [Opcode Reference](https://rgbds.gbdev.io/docs/v0.5.2/gbz80.7/)
+- [Opcode Table](https://gbdev.io/gb-opcodes/optables/)
+- [Pan Docs](https://gbdev.io/pandocs/single.html)
+- [GB ASM Tutorial](https://eldred.fr/gb-asm-tutorial/)
+- [more gbdev resources](https://gbdev.io/resources.html#asm)
+
+## Bugs & Glitches
+- [Fixes for Bugs and Glitches](https://github.com/pret/pokered/wiki/Bugs-and-Glitches)
+- [Design Flaws](https://github.com/pret/pokered/wiki/Design-Flaws)
+
+## How to add a new...
+- [Pokemon](Adding-a-New-Pokemon)
+- [Type (Dark)](Add-a-new-Type)
+- [Item (Big Nugget)](Add-a-new-item)
+- [Move (Heart Stamp)](Add-a-new-move)
+- [(Advanced) Move](https://github.com/pret/pokered/wiki/(Advanced)-Move)
+- [Wild encounter slots](Wild-encounter-slots)
+- [Add a New Map to the Game](Add-a-New-Map-to-the-Game)
+- [Attack animation tiles](Attack-animation-tiles)
+- [Map Sprite](Add-a-new-map-sprite)
+
+## How to edit the...
+- [Town Map](Edit-the-Town-Map)
+- [Wild encounters](Edit-the-wild-encounters)
+- [Maps that require FLASH](https://github.com/pret/pokered/wiki/Maps-that-require-Flash)
+- [Trainer movesets](https://github.com/pret/pokered/wiki/Edit-the-trainer-movesets)
+
+## Battle engine changes
+- [Attack after waking up from sleep](https://github.com/pret/pokered/wiki/Attack-after-waking-up-from-sleep)
+- [Poison, burn, and leech seed does 1/8th damage](https://github.com/pret/pokered/wiki/Poison,-burn-and-leech-seed-do-an-8th-of-max-HP)
+- [Check base power before skipping damage calculation](https://github.com/pret/pokered/wiki/Check-base-power-before-skipping-damage-calculation)
+- [Remove 25% chance for enemy stat down moves to miss](https://github.com/pret/pokered/wiki/Remove-25%25-chance-for-enemy-stat-down-moves-to-miss)
+- [Implement move priority system](https://github.com/pret/pokered/wiki/Implement-move-priority-system)
+- [Swift will not hit through fly or dig](https://github.com/pret/pokered/wiki/Swift-will-not-hit-through-fly-or-dig)
+
+## Upgrades to existing features
+- [Improve the Pokemon picture system](Improve-the-Pokemon-picture-system)
+- [Trainers are not Pokemon](https://github.com/pret/pokered/wiki/Trainers-are-not-Pokemon)
+
+## Features from different generations
+- [Running Shoes](Running-Shoes)
+- [Turn to face enemy trainers when "Seen" by them](Turn-to-face-enemy-trainers-when-seen-by-them)
+- [Adding Gender Selection](Adding-Gender-Selection-(original-tutorial-done-by-Mateo))
+- [Item Descriptions](https://github.com/pret/pokered/wiki/Item-Descriptions)
+- [Physical/Special Split](https://github.com/pret/pokered/wiki/Physical-Special-Split)
+
+## Removing features
+- [Remove Artificial Save Delay](Remove-Artificial-Save-Delay)
+- [Remove SHIFT Mode](Remove-SHIFT-Mode)
+- [Remove Redundant TrainerNamePointers](https://github.com/pret/pokered/wiki/Remove-Redundant-TrainerNamePointers)
+- [Remove Dakutens and Handakutens feature](https://github.com/pret/pokered/wiki/Remove-Dakutens-and-Handakutens-feature)
+- [Remove Japanese Opening Quote and put BOLD P in gfx/font/font_battle_extra.png](https://github.com/pret/pokered/wiki/Remove-Japanese-Opening-Quote-and-put-BOLD-P-in-gfx-font-font_battle_extra.png)
+- [Remove Blank Leader Name](https://github.com/pret/pokered/wiki/Remove-Blank-Leader-Names)
+
+## Restoring features
+- [Restore the `PRESENTS` text under the Game Freak logo in the title animation](Restore-the-PRESENTS-subtitle-under-the-Game-Freak-logo-in-the-intro-animation)
+- [Restore Japanese Title Screen (Red and Green)](https://github.com/pret/pokered/wiki/Restoring-Japanese-Title-Screen-from-Red-and-Green)
+- [Restoring the Prof. Oak fight](https://github.com/pret/pokered/wiki/Restoring-the-Prof.-Oak-fight)
+
+## Miscellaneous
+- [Build pokered with BLUEMONS.gb's debugging features (a REDMONS.gb of sorts)](Add-debug-mode-to-red)
+- [Adding an NPC that will trade your own pokemon back for evolution purposes](Adding-an-NPC-that-will-trade-your-own-pokemon-back-for-evolution-purposes)
+- [Restoring/adding PC tiles to the Celadon Hotel invisible PC](Restore-the-invisible-PC-in-the-Celadon-Hotel)
+- [Nuzlocke Mode](Nuzlocke-Mode-(UNDER-CONSTRUCTION))
+- [Elite Four Members play Gym Leader Battle Theme](https://github.com/pret/pokered/wiki/Elite-Four-Members-play-Gym-Leader-Battle-Theme)
+- [Expanding Tilesets Technique](https://github.com/pret/pokered/wiki/Expanding-Tilesets-Technique)
+- [Metric System](https://github.com/pret/pokered/wiki/Metric-System)
+- [Scripted Losses](https://github.com/pret/pokered/wiki/Scripted-Losses)
+
+## To do
+Feel free to contribute one of these!
+- How to add a new trainer
+- How to add a new move effect (ex. attack and defense up)
+- Fix AI glitch of Sabrina's Alakazam only using Recover against other Psychic Pokemon
+- Effectively everything. We need to add tutorials.
